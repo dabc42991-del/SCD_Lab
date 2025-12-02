@@ -1,0 +1,177 @@
+<style>
+/* basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Container helper */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header / Nav */
+.site-header {
+  background: #003366; /* dark blue — change as you like */
+  color: white;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+}
+
+.logo img {
+  max-height: 60px;
+}
+
+.site-nav ul {
+  list-style: none;
+  display: flex;
+}
+
+.site-nav li {
+  margin-left: 20px;
+}
+
+.site-nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+}
+
+.site-nav a:hover {
+  background: #0055a5;
+  border-radius: 4px;
+}
+
+/* Hero Section */
+.hero {
+  background: url('banner.jpg') no-repeat center center/cover;
+  height: 70vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-overlay {
+  background: rgba(0,0,0,0.5);
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid white;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.hero-btn:hover {
+  background: white;
+  color: #003366;
+}
+
+/* Departments Section */
+.departments {
+  padding: 60px 0;
+}
+
+.departments h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.dept-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.dept-item {
+  background: #f4f4f4;
+  padding: 30px;
+  text-align: center;
+  border-radius: 6px;
+  transition: transform 0.3s;
+}
+
+.dept-item:hover {
+  transform: translateY(-5px);
+  background: #eaeaea;
+}
+
+/* News Section */
+.news {
+  padding: 60px 0;
+}
+
+.news h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.news-item {
+  background: #f4f4f4;
+  padding: 30px;
+  text-align: center;
+  border-radius: 6px;
+  transition: transform 0.3s;
+}
+
+.news-item:hover {
+  transform: translateY(-5px);
+  background: #eaeaea;
+}
+
+/* Footer */
+.site-footer {
+  background: #003366;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.footer-nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 5px;
+}
+.footer-nav a:hover {
+  text-decoration: underline;
+}
+
+</style>
